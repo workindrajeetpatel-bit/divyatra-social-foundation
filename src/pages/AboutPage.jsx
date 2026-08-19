@@ -6,8 +6,8 @@ import director from '../assets/images/director.jpeg';
 
 const team = [
   { name: 'Sandeep patel', role: 'Director & President', image: directorimg },
-  { name: 'Geeta Devi', role: 'Director', image: director },
-  { name: 'Indrajeet Patel', role: ' General secretary & Technical Head ', image: technicalhead },
+  { name: 'Geeta Devi', role: 'Director', initial: 'GD', image: director },
+  { name: 'Indrajeet Patel', role: 'General secretary & Technical Head', image: technicalhead },
   /* { name: 'Smt. Kavita Mishra', role: 'Head – Education Wing', initial: 'KM' },*/
 ];
 
