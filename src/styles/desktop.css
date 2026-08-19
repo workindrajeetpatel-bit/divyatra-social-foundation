@@ -1,0 +1,93 @@
+/* ============================================================
+   DESKTOP ENHANCEMENTS — desktop.css
+   Additional styles for screens ≥ 768px (tablet + desktop)
+   ============================================================ */
+
+@media (min-width: 768px) {
+
+  /* Wider navbar padding on desktop */
+  .navbar {
+    padding: 0 40px;
+    height: 68px;
+  }
+
+  /* Show desktop nav links, hide hamburger */
+  .navbar__desktop-links {
+    display: flex;
+  }
+
+  .navbar__menu-btn {
+    display: none;
+  }
+
+  /* Hide mobile dropdown on desktop */
+  .nav-dropdown {
+    display: none;
+  }
+
+  /* Hero larger text on desktop */
+  .complaint-hero {
+    padding: 56px 40px 64px;
+  }
+
+  .complaint-hero__title {
+    font-size: 2.5rem;
+    letter-spacing: -0.8px;
+  }
+
+  .complaint-hero__desc {
+    font-size: 1.05rem;
+  }
+
+  /* Wider card padding on desktop */
+  .complaint-card {
+    padding: 44px 48px 48px;
+  }
+
+  /* Submit button — desktop: right-aligned */
+  .submit-btn {
+    align-self: flex-end;
+    min-width: 200px;
+  }
+
+  /* Toast positioning */
+  .toast {
+    bottom: 32px;
+    right: 32px;
+    left: auto;
+  }
+
+  /* Success card larger on desktop */
+  .success-card {
+    padding: 56px 52px;
+  }
+
+  .success-card__title {
+    font-size: 2rem;
+  }
+
+  .success-card__message {
+    font-size: 1rem;
+  }
+
+  /* Home hero — bigger text on desktop */
+  .home-hero {
+    padding: 80px 48px 100px;
+  }
+
+  .home-hero__title {
+    font-size: 3.2rem;
+  }
+
+  /* About hero — bigger on desktop */
+  .about-hero {
+    padding: 80px 48px 100px;
+  }
+
+  .about-hero__title {
+    font-size: 3rem;
+    letter-spacing: -1px;
+  }
+}
+
+

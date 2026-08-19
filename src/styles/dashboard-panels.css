@@ -1,0 +1,197 @@
+/* ══════════════════════════════════════════════
+   DASHBOARD — TABS & NEW PANELS
+   dashboard-panels.css
+   ══════════════════════════════════════════════ */
+
+/* Topbar */
+.dashboard-topbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 20px 24px 16px;
+  background: white;
+  border-bottom: 1px solid var(--border-default);
+}
+.dashboard-topbar__actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+
+/* Tab navigation */
+.dashboard-tabs {
+  display: flex;
+  padding: 0 24px;
+  background: white;
+  border-bottom: 2px solid var(--border-default);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.dashboard-tabs::-webkit-scrollbar { display: none; }
+.dashboard-tab {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 13px 20px;
+  background: none;
+  border: none;
+  border-bottom: 2.5px solid transparent;
+  margin-bottom: -2px;
+  font-family: var(--font-family);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.15s, border-color 0.15s;
+}
+.dashboard-tab:hover { color: var(--text-primary); }
+.dashboard-tab--active { color: var(--brand-orange); border-bottom-color: var(--brand-orange); }
+.dashboard-tab__count {
+  background: rgba(240,116,32,0.12);
+  color: var(--brand-orange);
+  border-radius: 20px;
+  padding: 1px 8px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+/* Panel wrapper */
+.db-panel { padding: 32px 24px; max-width: 680px; margin: 0 auto; width: 100%; }
+
+/* ── Change Password ── */
+.db-changepw-card {
+  background: white;
+  border-radius: var(--border-radius-lg);
+  padding: 32px;
+  border: 1.5px solid var(--border-default);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+.db-changepw-card__title { font-size: 1.25rem; font-weight: 800; color: var(--text-primary); margin-bottom: 8px; }
+.db-changepw-card__sub   { font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 24px; }
+
+.db-changepw-error {
+  background: rgba(220,38,38,0.07);
+  border: 1px solid rgba(220,38,38,0.25);
+  border-radius: 10px;
+  padding: 11px 14px;
+  font-size: 0.83rem;
+  color: #b91c1c;
+  margin-bottom: 20px;
+}
+
+.db-changepw-form { display: flex; flex-direction: column; gap: 18px; }
+
+.db-field { display: flex; flex-direction: column; gap: 7px; }
+.db-field label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.db-field__wrap { position: relative; display: flex; align-items: center; }
+.db-field__wrap input {
+  width: 100%;
+  padding: 11px 44px 11px 14px;
+  border: 1.5px solid var(--border-default);
+  border-radius: 10px;
+  font-family: var(--font-family);
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  background: var(--bg-input);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.db-field__wrap input:focus {
+  border-color: var(--brand-orange);
+  box-shadow: 0 0 0 3px rgba(240,116,32,0.1);
+}
+.db-field__eye,
+.db-field__match {
+  position: absolute;
+  right: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  color: var(--text-muted);
+  padding: 2px;
+}
+.db-field__eye:hover { color: var(--text-primary); }
+
+.db-strength { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
+.db-strength__bar { display: flex; gap: 4px; flex: 1; }
+.db-strength__seg { height: 5px; flex: 1; border-radius: 3px; transition: background 0.3s; }
+
+.db-pw-reqs { list-style: none; display: flex; flex-direction: column; gap: 5px; font-size: 0.8rem; padding: 0; margin: 0; }
+
+.db-changepw-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 28px;
+  background: var(--brand-orange-gradient);
+  color: white;
+  border: none;
+  border-radius: var(--border-radius-pill);
+  font-family: var(--font-family);
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: var(--shadow-btn);
+  transition: transform 0.15s, box-shadow 0.15s, opacity 0.15s;
+  margin-top: 4px;
+}
+.db-changepw-btn:hover:not(:disabled) { transform: translateY(-2px); box-shadow: var(--shadow-btn-hover); }
+.db-changepw-btn:disabled { opacity: 0.45; cursor: not-allowed; box-shadow: none; }
+
+.db-changepw-success {
+  background: white;
+  border: 1.5px solid #bbf7d0;
+  border-radius: var(--border-radius-lg);
+  padding: 48px 32px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  animation: cardEntrance 0.3s ease forwards;
+}
+.db-changepw-success h2 { font-size: 1.3rem; font-weight: 800; color: #15803d; }
+.db-changepw-success p  { font-size: 0.875rem; color: var(--text-secondary); max-width: 360px; }
+
+/* ── Audit Log ── */
+.db-audit-card {
+  background: white;
+  border-radius: var(--border-radius-lg);
+  padding: 32px;
+  border: 1.5px solid var(--border-default);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+.db-audit-card__title { font-size: 1.25rem; font-weight: 800; color: var(--text-primary); margin-bottom: 8px; }
+.db-audit-card__sub   { font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 24px; line-height: 1.6; }
+.db-audit-empty { text-align: center; padding: 40px 20px; font-size: 0.875rem; color: var(--text-muted); }
+
+.db-audit-list {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-default);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.db-audit-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border-default);
+  transition: background 0.15s;
+}
+.db-audit-item:last-child { border-bottom: none; }
+.db-audit-item:hover { background: var(--bg-subtle); }
+.db-audit-item__icon  { font-size: 1.1rem; flex-shrink: 0; margin-top: 1px; }
+.db-audit-item__body  { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+.db-audit-item__label { font-size: 0.85rem; font-weight: 700; }
+.db-audit-item__meta  { font-size: 0.78rem; color: var(--text-secondary); }
+.db-audit-item__time  { font-size: 0.74rem; color: var(--text-muted); font-family: 'Courier New', monospace; }

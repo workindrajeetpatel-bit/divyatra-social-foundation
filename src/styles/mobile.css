@@ -1,0 +1,152 @@
+/* ============================================================
+   MOBILE OVERRIDES — mobile.css
+   Override/adjust styles for screens < 768px (phones)
+   ============================================================ */
+
+@media (max-width: 767px) {
+
+  /* Compact navbar */
+  .navbar {
+    padding: 0 16px;
+    height: 58px;
+  }
+
+  .navbar__logo {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+  }
+
+  .navbar__logo-letter {
+    font-size: 0.95rem;
+  }
+
+  .navbar__name {
+    font-size: 0.9rem;
+  }
+
+  .navbar__subtitle {
+    font-size: 0.56rem;
+  }
+
+  /* Hamburger open animation */
+  .navbar__menu-btn.open span:nth-child(1) {
+    transform: translateY(7.5px) rotate(45deg);
+  }
+  .navbar__menu-btn.open span:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+  .navbar__menu-btn.open span:nth-child(3) {
+    transform: translateY(-7.5px) rotate(-45deg);
+  }
+
+  /* Nav dropdown — full width on mobile */
+  .nav-dropdown {
+    position: fixed;
+    top: 58px;
+    left: 0;
+    right: 0;
+    border-radius: 0 0 16px 16px;
+    min-width: 0;
+    border-top: none;
+  }
+
+  .nav-dropdown__item {
+    font-size: 0.9rem;
+    padding: 13px 16px;
+  }
+
+  /* Hero — compact */
+  .complaint-hero {
+    padding: 32px 20px 44px;
+  }
+
+  .complaint-hero__title {
+    font-size: 1.6rem;
+    letter-spacing: -0.3px;
+  }
+
+  .complaint-hero__desc {
+    font-size: 0.9rem;
+  }
+
+  .complaint-hero__badge {
+    font-size: 0.65rem;
+    padding: 5px 12px;
+  }
+
+  /* Card — full width on mobile */
+  .complaint-container {
+    padding: 0 16px 40px;
+    align-items: stretch;
+  }
+
+  .complaint-card {
+    max-width: 100%;
+    padding: 24px 18px 28px;
+    border-radius: 20px;
+    margin-top: 20px;
+  }
+
+  .complaint-card__header {
+    margin-bottom: 20px;
+  }
+
+  .complaint-card__title {
+    font-size: 1.05rem;
+  }
+
+  /* Submit button — full width on mobile */
+  .submit-btn {
+    align-self: stretch;
+    width: 100%;
+  }
+
+  /* Toast — full width on mobile */
+  .toast {
+    bottom: 20px;
+    left: 16px;
+    right: 16px;
+    max-width: none;
+    animation: toastInMobile 0.3s ease forwards;
+  }
+
+  @keyframes toastInMobile {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Success card mobile */
+  .success-card {
+    max-width: 100%;
+    padding: 36px 22px;
+  }
+
+  .success-card__title {
+    font-size: 1.4rem;
+  }
+
+  .success-card__btn {
+    width: 100%;
+    justify-content: center;
+    padding: 14px 20px;
+  }
+  /* Home hero — compact on mobile */
+  .home-hero {
+    padding: 52px 24px 60px;
+    min-height: unset;
+  }
+
+  .home-hero__content {
+    max-width: 100%;
+  }
+
+  .home-hero__title {
+    font-size: 2rem;
+  }
+
+  .home-hero__actions {
+    justify-content: flex-start;
+  }
+}
