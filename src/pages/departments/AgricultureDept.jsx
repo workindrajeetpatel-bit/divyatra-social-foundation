@@ -11,7 +11,7 @@ const DEPT = {
   ctaBanner: 'A prosperous farmer means a prosperous nation.',
   ctaSub: 'Join our mission or support our agriculture development initiatives.',
   //initial will be used in later when the position will be decided
-  head: { name: '', role: '', initials: '', bio: 'With deep roots in rural farming communities, Mr. Ram Prasad Yadav leads our agriculture department with a passion for farmer welfare and sustainable development.' },
+  head: { name: '', role: '', initials: '', bio: 'With deep roots in rural farming communities,  our agriculture department with a passion for farmer welfare and sustainable development.' },
 
   mission: [
     'To improve the income and livelihood of small and marginal farmers.',
@@ -155,7 +155,7 @@ export default function AgricultureDept({ onNavigate }) {
             </div>
           </div>
           <div className="dept-card">
-            <h2 className="dept-card__title"><span className="dept-card__icon">📊</span> Key Impact (2024-25)</h2>
+            <h2 className="dept-card__title"><span className="dept-card__icon">📊</span> Key Impact (2026-27)</h2>
             <div className="dept-stats">
               {DEPT.stats.map((s, i) => (
                 <div key={i} className="dept-stat">

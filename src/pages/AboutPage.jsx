@@ -27,7 +27,7 @@ export default function AboutPage({ onNavigate }) {
           <div className="about-hero__badge">🌿 Our Story</div>
           <h1 className="about-hero__title">About Divyayatra<br />Social Foundation</h1>
           <p className="about-hero__desc">
-            Founded in 2018, Divyayatra Social Foundation is a non-profit organisation
+            Founded in 2026, Divyayatra Social Foundation is a non-profit organisation
             committed to empowering rural communities across Varanasi district through
             education, healthcare, farmer welfare, and transparent governance.
           </p>

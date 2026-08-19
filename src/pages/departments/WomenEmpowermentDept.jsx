@@ -15,7 +15,7 @@ const DEPT = {
 
 
   //initial will be used in later when the position will be decided
-  head: { name: '', role: '', initials: '', bio: 'With a vision to empower women and create equal opportunities, Mrs. Geeta Devi leads our women empowerment initiatives with dedication and compassion.' },
+  head: { name: '', role: '', initials: '', bio: 'With a vision to empower women and create equal opportunities,  our women empowerment initiatives with dedication and compassion.' },
   mission: [
     'To empower women through education and skill development.',
     'To promote health awareness and mental well-being.',
@@ -140,7 +140,7 @@ export default function WomenEmpowermentDept({ onNavigate }) {
           </div>
           <div className="dept-card">
             <h2 className="dept-card__title">
-              <span className="dept-card__icon">📊</span> Key Impact (2024-25)
+              <span className="dept-card__icon">📊</span> Key Impact (2026-27)
             </h2>
             <div className="dept-stats">
               {DEPT.stats.map((s, i) => (

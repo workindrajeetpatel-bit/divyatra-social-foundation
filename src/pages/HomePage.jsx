@@ -6,7 +6,7 @@ export default function HomePage({ onNavigate }) {
   const stats = [
     { number: 'Upto 100', label: 'Beneficiaries' },
     { number: 'Upto 10',     label: 'Villages Covered' },
-    { number: 'Upto 500',    label: 'Volunteers' },
+    { number: 'Upto 50',    label: 'Volunteers' },
     { number: 'Upto 1 yrs',   label: 'Of Service' },
   ];
 

@@ -12,7 +12,7 @@ const DEPT = {
   ctaSub: 'Join our mission or support our health initiatives.',
 
   //initial will be used in later when the position will be decided
-  head: { name: '', role: '', initials: '', bio: 'Dr. Sunita Sharma leads our health department with over 15 years of medical experience, dedicated to bringing quality healthcare to every doorstep in rural Varanasi.' },
+  head: { name: '', role: '', initials: '', bio: ' our health department with over 15 years of medical experience, dedicated to bringing quality healthcare to every doorstep in rural Varanasi.' },
   mission: [
     'To provide free healthcare access to underprivileged rural communities.',
     'To promote preventive health and hygiene awareness.',
@@ -156,7 +156,7 @@ export default function HealthDept({ onNavigate }) {
             </div>
           </div>
           <div className="dept-card">
-            <h2 className="dept-card__title"><span className="dept-card__icon">📊</span> Key Impact (2024-25)</h2>
+            <h2 className="dept-card__title"><span className="dept-card__icon">📊</span> Key Impact (2026-27)</h2>
             <div className="dept-stats">
               {DEPT.stats.map((s, i) => (
                 <div key={i} className="dept-stat">

@@ -12,7 +12,7 @@ const DEPT = {
   ctaSub: 'Join our mission or support our education initiatives.',
 
   //initial will be used in later when the position will be decided
-  head: { name: '', role: '', initials: '', bio: 'With a passion for creating equal educational opportunities for all, Mr. Rajesh Kumar spearheads our education department with vision and dedication.' },
+  head: { name: '', role: '', initials: '', bio: 'With a passion for creating equal educational opportunities for all,  our education department with vision and dedication.' },
   mission: [
     'To provide quality education to underprivileged children and youth.',
     'To offer scholarships and financial support for deserving students.',
@@ -157,7 +157,7 @@ export default function EducationDept({ onNavigate }) {
 
 
           <div className="dept-card">
-            <h2 className="dept-card__title"><span className="dept-card__icon">📊</span> Key Impact (2024-25)</h2>
+            <h2 className="dept-card__title"><span className="dept-card__icon">📊</span> Key Impact (2026-27)</h2>
             <div className="dept-stats">
               {DEPT.stats.map((s, i) => (
                 <div key={i} className="dept-stat">
