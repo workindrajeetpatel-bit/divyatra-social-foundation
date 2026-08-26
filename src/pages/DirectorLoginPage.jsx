@@ -234,7 +234,7 @@ export default function DirectorLoginPage({ onLoginSuccess }) {
           </div>
         )}
 
-        {/* Demo Credentials Drawer */}
+        {/* Demo Credentials Drawer 
         <div className="dl-demo-drawer">
           <button
             type="button"
@@ -278,7 +278,7 @@ export default function DirectorLoginPage({ onLoginSuccess }) {
               )}
             </div>
           )}
-        </div>
+        </div>  */}
       </div>
     </div>
   );
