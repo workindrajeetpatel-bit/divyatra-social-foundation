@@ -202,7 +202,8 @@ export default function MemberModal({ isOpen, onClose }) {
             {!isSetupDone && (
               <div className="modal-setup-warn">
                 <strong>⚙️ Setup required</strong>
-                Payment keys not configured. Fill in details to test the form. See <code>apps-script/SETUP.md</code> to enable live payments.
+                Payment keys not configured. Fill in details to test the form. 
+              { /* See <code>apps-script/SETUP.md</code> to enable live payments. */ }
               </div>
             )}
             {error && <div className="modal-error">{error}</div>}
