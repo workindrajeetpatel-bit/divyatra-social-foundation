@@ -64,7 +64,7 @@ const DEPT = {
 
 const avatarColors = ['#F07420', '#e91e8c', '#7c3aed', '#16a34a', '#2563eb', '#d97706'];
 
-export default function WomenEmpowermentDept({ onNavigate }) {
+export default function WomenEmpowermentDept({ onNavigate, onDonate, onMember }) {
   return (
     <main className="dept-page dept--women" role="main">
 
@@ -87,10 +87,10 @@ export default function WomenEmpowermentDept({ onNavigate }) {
           <div className="dept-hero__underline" />
           <p className="dept-hero__desc">{DEPT.desc}</p>
           <div className="dept-hero__actions">
-            <button id="women-join-btn" className="dept-hero__btn dept-hero__btn--primary" disabled title="Coming soon">
+            <button id="women-join-btn" className="dept-hero__btn dept-hero__btn--primary" onClick={onMember}>
               👤 Join This Department
             </button>
-            <button id="women-support-btn" className="dept-hero__btn dept-hero__btn--secondary">
+            <button id="women-support-btn" className="dept-hero__btn dept-hero__btn--secondary" onClick={onDonate}>
               🤝 Support This Department
             </button>
           </div>
@@ -232,10 +232,10 @@ export default function WomenEmpowermentDept({ onNavigate }) {
           </div>
         </div>
         <div className="dept-cta-banner__actions">
-          <button id="women-cta-join" className="dept-hero__btn dept-hero__btn--primary" disabled title="Coming soon">
+          <button id="women-cta-join" className="dept-hero__btn dept-hero__btn--primary" onClick={onMember}>
             👤 Join This Department
           </button>
-          <button id="women-cta-support" className="dept-hero__btn dept-hero__btn--secondary" disabled title="Coming soon">
+          <button id="women-cta-support" className="dept-hero__btn dept-hero__btn--secondary" onClick={onDonate}>
             🤝 Support This Department
           </button>
         </div>

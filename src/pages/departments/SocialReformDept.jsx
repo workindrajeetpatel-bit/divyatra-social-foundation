@@ -101,7 +101,7 @@ function DeptFooter({ onNavigate }) {
   );
 }
 
-export default function SocialReformDept({ onNavigate }) {
+export default function SocialReformDept({ onNavigate, onDonate, onMember }) {
   return (
     <main className="dept-page dept--social-reform" role="main">
 
@@ -122,10 +122,10 @@ export default function SocialReformDept({ onNavigate }) {
           <div className="dept-hero__underline" />
           <p className="dept-hero__desc">{DEPT.desc}</p>
           <div className="dept-hero__actions">
-            <button id="social-join-btn" className="dept-hero__btn dept-hero__btn--primary" disabled title="Coming soon">
+            <button id="social-join-btn" className="dept-hero__btn dept-hero__btn--primary" onClick={onMember}>
               👤 Join This Department
             </button>
-            <button id="social-support-btn" className="dept-hero__btn dept-hero__btn--secondary">
+            <button id="social-support-btn" className="dept-hero__btn dept-hero__btn--secondary" onClick={onDonate}>
               🤝 Support This Department
             </button>
           </div>
@@ -235,8 +235,8 @@ export default function SocialReformDept({ onNavigate }) {
           </div>
         </div>
         <div className="dept-cta-banner__actions">
-          <button id="social-cta-join" className="dept-hero__btn dept-hero__btn--primary" disabled title="Coming soon">👤 Join This Department</button>
-          <button id="social-cta-support" className="dept-hero__btn dept-hero__btn--secondary" disabled title="Coming soon">🤝 Support This Department</button>
+          <button id="social-cta-join" className="dept-hero__btn dept-hero__btn--primary" onClick={onMember}>👤 Join This Department</button>
+          <button id="social-cta-support" className="dept-hero__btn dept-hero__btn--secondary" onClick={onDonate}>🤝 Support This Department</button>
         </div>
       </div>
 

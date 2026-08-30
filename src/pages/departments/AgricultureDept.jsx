@@ -100,7 +100,7 @@ function DeptFooter({ onNavigate }) {
   );
 }
 
-export default function AgricultureDept({ onNavigate }) {
+export default function AgricultureDept({ onNavigate, onDonate, onMember }) {
   return (
     <main className="dept-page dept--agriculture" role="main">
 
@@ -119,8 +119,8 @@ export default function AgricultureDept({ onNavigate }) {
           <div className="dept-hero__underline" />
           <p className="dept-hero__desc">{DEPT.desc}</p>
           <div className="dept-hero__actions">
-            <button id="agri-join-btn" className="dept-hero__btn dept-hero__btn--primary" disabled title="Coming soon">👤 Join This Department</button>
-            <button id="agri-support-btn" className="dept-hero__btn dept-hero__btn--secondary">🤝 Support This Department</button>
+            <button id="agri-join-btn" className="dept-hero__btn dept-hero__btn--primary" onClick={onMember}>👤 Join This Department</button>
+            <button id="agri-support-btn" className="dept-hero__btn dept-hero__btn--secondary" onClick={onDonate}>🤝 Support This Department</button>
           </div>
         </div>
         <div className="dept-hero__right">
@@ -228,8 +228,8 @@ export default function AgricultureDept({ onNavigate }) {
           </div>
         </div>
         <div className="dept-cta-banner__actions">
-          <button id="agri-cta-join" className="dept-hero__btn dept-hero__btn--primary" disabled title="Coming soon">👤 Join This Department</button>
-          <button id="agri-cta-support" className="dept-hero__btn dept-hero__btn--secondary" disabled title="Coming soon">🤝 Support This Department</button>
+          <button id="agri-cta-join" className="dept-hero__btn dept-hero__btn--primary" onClick={onMember}>👤 Join This Department</button>
+          <button id="agri-cta-support" className="dept-hero__btn dept-hero__btn--secondary" onClick={onDonate}>🤝 Support This Department</button>
         </div>
       </div>
 

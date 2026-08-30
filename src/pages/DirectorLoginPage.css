@@ -23,6 +23,7 @@
   opacity: 0.18;
   pointer-events: none;
 }
+
 .dl-page__blob--1 {
   width: 500px;
   height: 500px;
@@ -31,6 +32,7 @@
   right: -100px;
   animation: blobFloat 8s ease-in-out infinite;
 }
+
 .dl-page__blob--2 {
   width: 400px;
   height: 400px;
@@ -41,8 +43,15 @@
 }
 
 @keyframes blobFloat {
-  0%, 100% { transform: translate(0, 0) scale(1); }
-  50%       { transform: translate(20px, -20px) scale(1.05); }
+
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  50% {
+    transform: translate(20px, -20px) scale(1.05);
+  }
 }
 
 /* ── Card ── */
@@ -64,8 +73,15 @@
 }
 
 @keyframes cardEntrance {
-  from { opacity: 0; transform: translateY(24px) scale(0.97); }
-  to   { opacity: 1; transform: translateY(0)    scale(1); }
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 /* Header */
@@ -82,8 +98,15 @@
 }
 
 @keyframes iconPulse {
-  0%, 100% { transform: scale(1); }
-  50%       { transform: scale(1.08); }
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.08);
+  }
 }
 
 .dl-card__title {
@@ -128,8 +151,15 @@
 }
 
 @keyframes dotBlink {
-  0%, 100% { opacity: 1; }
-  50%       { opacity: 0.3; }
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.3;
+  }
 }
 
 /* ── Lockout Banner ── */
@@ -202,11 +232,27 @@
 }
 
 @keyframes shake {
-  0%, 100% { transform: translateX(0); }
-  20%       { transform: translateX(-6px); }
-  40%       { transform: translateX(6px); }
-  60%       { transform: translateX(-4px); }
-  80%       { transform: translateX(4px); }
+
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+
+  20% {
+    transform: translateX(-6px);
+  }
+
+  40% {
+    transform: translateX(6px);
+  }
+
+  60% {
+    transform: translateX(-4px);
+  }
+
+  80% {
+    transform: translateX(4px);
+  }
 }
 
 /* ── Form fields ── */
@@ -339,7 +385,9 @@
 }
 
 @keyframes spin {
-  to { transform: rotate(360deg); }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 /* ── Security notice ── */
@@ -371,13 +419,14 @@
 }
 
 .dl-attempts-bar__pip--active {
-  background: #f59e0b; /* amber for failed attempts */
+  background: #f59e0b;
+  /* amber for failed attempts */
   box-shadow: 0 0 8px rgba(245, 158, 11, 0.6);
 }
 
-/* Make pips redder as failure attempts accumulate to 4 */
-.dl-attempts-bar:has(.dl-attempts-bar__pip--active:nth-child(4)) .dl-attempts-bar__pip--active {
-  background: #ef4444; /* critical red warning */
+.dl-attempts-bar__pip--critical {
+  background: #ef4444;
+  /* critical red warning */
   box-shadow: 0 0 8px rgba(239, 68, 68, 0.6);
 }
 
@@ -424,8 +473,15 @@
 }
 
 @keyframes slideDown {
-  from { opacity: 0; transform: translateY(-6px); }
-  to   { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .dl-demo-text {
@@ -489,14 +545,20 @@
 .dl-demo-toast {
   text-align: center;
   font-size: 0.72rem;
-  color: #34d399; /* emerald-400 */
+  color: #34d399;
+  /* emerald-400 */
   margin-top: 8px;
   animation: fadeIn 0.2s ease forwards;
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; }
-  to   { opacity: 1; }
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
 }
 
 /* Responsive */
@@ -505,5 +567,8 @@
     padding: 32px 24px 24px;
     border-radius: 20px;
   }
-  .dl-card__title { font-size: 1.4rem; }
+
+  .dl-card__title {
+    font-size: 1.4rem;
+  }
 }

@@ -60,7 +60,7 @@ export const DEFAULT_USERS = [
     passwordHash: 'd2d21c01aa20ce46d5ef9655974f4b0b1c148ba2d2caaac6890490bf7ccee5a8',
     role: 'DIRECTOR',
     displayName: 'Director',
-    notificationEmail: 'indrajeetpatel2308@gmail.com',
+    notificationEmail: 'indrajeetpatel2308@gmail.com, divyayatrasocial@gmail.com',
     createdAt: '2025-01-01T00:00:00Z',
   },
 ];
@@ -81,8 +81,8 @@ export const SESSION = {
 
 // ── localStorage keys ─────────────────────────────────────────────────────────
 export const STORAGE_KEYS = {
-  session:         'dvsf_session',
+  session: 'dvsf_session',
   passwordOverride: (userId) => `dvsf_pw_${userId}`,
-  rateLimit:       (username) => `dvsf_rl_${username}`,
-  auditLog:        'dvsf_audit_log',
+  rateLimit: (username) => `dvsf_rl_${username}`,
+  auditLog: 'dvsf_audit_log',
 };

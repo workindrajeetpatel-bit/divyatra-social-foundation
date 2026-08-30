@@ -17,7 +17,7 @@ const NAV_ITEMS = [
   { id: 'director', label: 'Director Login', icon: '🔒' },
 ];
 
-export default function Navbar({ currentPage, onNavigate }) {
+export default function Navbar({ currentPage, onNavigate, onDonate, onMember }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [deptOpen, setDeptOpen] = useState(false);
   const dropdownRef = useRef(null);
@@ -148,11 +148,21 @@ export default function Navbar({ currentPage, onNavigate }) {
           Submit Grievance
         </button>
 
+        {/* Become a Member */}
+        <button
+          id="desktop-nav-member"
+          className="navbar__member"
+          onClick={onMember}
+          aria-label="Become a member"
+        >
+          Become a Member
+        </button>
+
         {/* Donate Now */}
         <button
           id="desktop-nav-donate"
           className="navbar__donate"
-          onClick={() => { /* TODO: add donation link */ }}
+          onClick={onDonate}
           aria-label="Donate now"
         >
           Donate Now
@@ -222,10 +232,20 @@ export default function Navbar({ currentPage, onNavigate }) {
             id="mobile-nav-donate"
             className="nav-dropdown__item nav-dropdown__item--donate"
             role="menuitem"
-            onClick={() => { /* TODO: add donation link */ }}
+            onClick={() => { setMenuOpen(false); onDonate && onDonate(); }}
           >
-            <span aria-hidden="true"></span>
+            <span aria-hidden="true">🧡</span>
             Donate Now
+          </button>
+
+          <button
+            id="mobile-nav-member"
+            className="nav-dropdown__item nav-dropdown__item--member"
+            role="menuitem"
+            onClick={() => { setMenuOpen(false); onMember && onMember(); }}
+          >
+            <span aria-hidden="true">🌟</span>
+            Become a Member
           </button>
         </div>
       )}

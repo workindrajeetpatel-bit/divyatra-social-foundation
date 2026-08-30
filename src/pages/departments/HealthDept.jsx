@@ -101,7 +101,7 @@ function DeptFooter({ onNavigate }) {
   );
 }
 
-export default function HealthDept({ onNavigate }) {
+export default function HealthDept({ onNavigate, onDonate, onMember }) {
   return (
     <main className="dept-page dept--health" role="main">
 
@@ -120,8 +120,8 @@ export default function HealthDept({ onNavigate }) {
           <div className="dept-hero__underline" />
           <p className="dept-hero__desc">{DEPT.desc}</p>
           <div className="dept-hero__actions">
-            <button id="health-join-btn" className="dept-hero__btn dept-hero__btn--primary" disabled title="Coming soon">👤 Join This Department</button>
-            <button id="health-support-btn" className="dept-hero__btn dept-hero__btn--secondary">🤝 Support This Department</button>
+            <button id="health-join-btn" className="dept-hero__btn dept-hero__btn--primary" onClick={onMember}>👤 Join This Department</button>
+            <button id="health-support-btn" className="dept-hero__btn dept-hero__btn--secondary" onClick={onDonate}>🤝 Support This Department</button>
           </div>
         </div>
         <div className="dept-hero__right">
@@ -229,8 +229,8 @@ export default function HealthDept({ onNavigate }) {
           </div>
         </div>
         <div className="dept-cta-banner__actions">
-          <button id="health-cta-join" className="dept-hero__btn dept-hero__btn--primary" disabled title="Coming soon">👤 Join This Department</button>
-          <button id="health-cta-support" className="dept-hero__btn dept-hero__btn--secondary" disabled title="Coming soon">🤝 Support This Department</button>
+          <button id="health-cta-join" className="dept-hero__btn dept-hero__btn--primary" onClick={onMember}>👤 Join This Department</button>
+          <button id="health-cta-support" className="dept-hero__btn dept-hero__btn--secondary" onClick={onDonate}>🤝 Support This Department</button>
         </div>
       </div>
 

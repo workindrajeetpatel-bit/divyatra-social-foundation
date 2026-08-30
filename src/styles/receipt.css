@@ -1,0 +1,635 @@
+/* ═══════════════════════════════════════════════════════════════════
+   DIVYAYATRA SOCIAL FOUNDATION — EXECUTIVE RECEIPT & MEMBER CARD CSS
+   Fixed 960px width — optimized for PDF capture & ultra-sharp print
+═══════════════════════════════════════════════════════════════════ */
+
+/* ── Outer Wrapper ── */
+.receipt-wrapper {
+  width: 960px;
+  min-height: 560px;
+  background: linear-gradient(180deg, #ffffff 0%, #fcfbf9 100%);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  color: #1e293b;
+  border: 3px double #0a1931;
+  outline: 1px solid #F07420;
+  outline-offset: -5px;
+  box-shadow: 0 12px 48px rgba(10, 25, 49, 0.15);
+  overflow: hidden;
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* Watermark background graphic */
+.receipt-wrapper::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(240, 116, 32, 0.04) 0%, rgba(10, 25, 49, 0.02) 70%, transparent 100%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ── Header ── */
+.receipt-header {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  padding: 14px 20px;
+  background: #ffffff;
+  border-bottom: 2px solid #F07420;
+  gap: 16px;
+}
+
+.receipt-header__brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 200px;
+  border-right: 1px solid #e2e8f0;
+  padding-right: 16px;
+}
+
+.receipt-logo-img {
+  width: 68px;
+  height: 68px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+}
+
+.receipt-brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.receipt-brand-name {
+  font-size: 14px;
+  font-weight: 900;
+  color: #0a1931;
+  letter-spacing: 1.5px;
+  line-height: 1;
+}
+
+.receipt-brand-sub {
+  font-size: 9px;
+  color: #F07420;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+/* Center Org Branding */
+.receipt-header__org {
+  flex: 1;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.receipt-org-name {
+  font-size: 26px;
+  font-weight: 900;
+  color: #0a1931;
+  letter-spacing: 3px;
+  line-height: 1.1;
+  margin: 0;
+  text-shadow: 0 1px 1px rgba(0,0,0,0.05);
+}
+
+.receipt-org-sub {
+  font-size: 10px;
+  font-weight: 800;
+  color: #F07420;
+  letter-spacing: 1.5px;
+  margin: 3px 0 2px;
+  text-transform: uppercase;
+}
+
+.receipt-org-tagline {
+  font-size: 8.5px;
+  color: #1e3a8a;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Right Meta (Receipt No + Date + QR) */
+.receipt-header__meta {
+  min-width: 220px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: flex-end;
+  border-left: 1px solid #e2e8f0;
+  padding-left: 16px;
+}
+
+.receipt-meta-block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.receipt-meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.receipt-meta-label {
+  font-size: 8px;
+  color: #64748b;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.receipt-meta-value {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: #fff7ed;
+  border: 1.5px solid #F07420;
+  color: #c2410c;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  box-shadow: 0 1px 3px rgba(240, 116, 32, 0.12);
+}
+
+.receipt-meta-value--date {
+  background: #eff6ff;
+  border-color: #0a1931;
+  color: #0a1931;
+  box-shadow: 0 1px 3px rgba(10, 25, 49, 0.12);
+}
+
+.receipt-qr-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background: #ffffff;
+  padding: 4px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+}
+
+.receipt-qr-label {
+  font-size: 6.5px;
+  font-weight: 800;
+  color: #0a1931;
+  letter-spacing: 0.8px;
+  text-align: center;
+}
+
+/* ── Banner ── */
+.receipt-banner {
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(135deg, #0a1931 0%, #1e293b 50%, #0a1931 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 10px 16px 9px;
+  border-top: 2.5px solid #F07420;
+  border-bottom: 2.5px solid #F07420;
+  box-shadow: inset 0 1px 4px rgba(0,0,0,0.3);
+}
+
+.receipt-banner-title {
+  font-size: 15px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  color: #f59e0b;
+  text-transform: uppercase;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.6);
+  line-height: 1.2;
+}
+
+.receipt-banner-validity {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 9.5px;
+  font-weight: 700;
+  color: #ffffff;
+  background: rgba(240, 116, 32, 0.9);
+  padding: 2px 14px;
+  border-radius: 12px;
+  letter-spacing: 1px;
+  border: 1px solid rgba(255,255,255,0.4);
+}
+
+/* ── Body ── */
+.receipt-body {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: 0;
+  min-height: 310px;
+  border-bottom: 2px solid #F07420;
+  background: #ffffff;
+}
+
+.receipt-body__left {
+  flex: 1.25;
+  padding: 16px;
+  border-right: 1.5px solid #f1f5f9;
+}
+
+.receipt-body__right {
+  flex: 1.1;
+  padding: 16px;
+  border-right: 1.5px solid #f1f5f9;
+  background: #fafafa;
+}
+
+.receipt-body__panel {
+  width: 220px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(180deg, #fffdfa 0%, #fff8f0 100%);
+  box-sizing: border-box;
+}
+
+/* Field Rows */
+.receipt-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 9px;
+  padding: 5px 8px;
+  border-radius: 6px;
+  background: #ffffff;
+  border: 1px solid #f1f5f9;
+  min-height: 30px;
+  box-sizing: border-box;
+  transition: all 0.15s ease;
+}
+
+.receipt-field:nth-child(even) {
+  background: #f8fafc;
+}
+
+.receipt-field__icon-wrap {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: #fff3e8;
+  color: #F07420;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  flex-shrink: 0;
+  border: 1px solid rgba(240, 116, 32, 0.2);
+}
+
+.receipt-field__label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #475569;
+  min-width: 105px;
+  flex-shrink: 0;
+}
+
+.receipt-field__sep {
+  color: #cbd5e1;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.receipt-field__value {
+  font-size: 11px;
+  font-weight: 700;
+  color: #0f172a;
+  flex: 1;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.receipt-field__value small {
+  font-size: 9px;
+  font-weight: 600;
+  color: #64748b;
+  display: block;
+}
+
+/* Badges inside fields */
+.pill-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 14px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+
+.pill-badge--navy {
+  background: #0a1931;
+  color: #f59e0b;
+  border: 1px solid #F07420;
+}
+
+.pill-badge--saffron {
+  background: linear-gradient(135deg, #F07420 0%, #ea580c 100%);
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(240, 116, 32, 0.3);
+}
+
+.pill-badge--green {
+  background: #ecfdf5;
+  color: #047857;
+  border: 1px solid #10b981;
+}
+
+/* Photo & Certification Panel */
+.member-photo-frame {
+  width: 96px;
+  height: 116px;
+  border: 2px solid #F07420;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(240, 116, 32, 0.2);
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.member-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.member-photo-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #94a3b8;
+  gap: 4px;
+}
+
+.member-photo-empty svg {
+  width: 42px;
+  height: 42px;
+  fill: #cbd5e1;
+}
+
+.member-photo-empty span {
+  font-size: 7.5px;
+  font-weight: 800;
+  color: #64748b;
+  letter-spacing: 0.5px;
+}
+
+.member-cert-box {
+  background: #ffffff;
+  border: 1px solid #fed7aa;
+  border-left: 3px solid #F07420;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 9.5px;
+  color: #334155;
+  line-height: 1.5;
+  margin-bottom: 12px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.member-cert-box strong {
+  color: #c2410c;
+}
+
+/* Official Digital Seal */
+.official-seal-graphic {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 2px double #F07420;
+  background: radial-gradient(circle, #fff7ed 0%, #ffedd5 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(240, 116, 32, 0.25);
+  margin-bottom: 6px;
+}
+
+.official-seal-inner {
+  text-align: center;
+  line-height: 1;
+}
+
+.official-seal-inner span {
+  font-size: 6px;
+  font-weight: 900;
+  color: #0a1931;
+  letter-spacing: 0.5px;
+  display: block;
+}
+
+.official-seal-inner strong {
+  font-size: 8px;
+  color: #F07420;
+  display: block;
+  margin-top: 1px;
+}
+
+/* Signature area */
+.receipt-signature {
+  border-top: 1.5px solid #0a1931;
+  padding-top: 6px;
+  width: 100%;
+  text-align: center;
+}
+
+.receipt-signature-script {
+  font-family: 'Brush Script MT', cursive, sans-serif;
+  font-size: 20px;
+  color: #0a1931;
+  line-height: 1;
+}
+
+.receipt-signatory-name {
+  font-size: 10.5px;
+  font-weight: 800;
+  color: #0f172a;
+  margin-top: 3px;
+}
+
+.receipt-signatory-role {
+  font-size: 9px;
+  color: #475569;
+  font-weight: 600;
+}
+
+.receipt-signatory-org {
+  font-size: 8.5px;
+  color: #ea580c;
+  font-weight: 800;
+}
+
+/* Appreciation box (for donation receipt) */
+.receipt-appreciation {
+  margin-top: 12px;
+  text-align: center;
+  padding: 10px;
+  background: linear-gradient(135deg, #fffcf8 0%, #fff7ed 100%);
+  border: 1.5px solid #fed7aa;
+  border-radius: 8px;
+  font-size: 10px;
+  color: #334155;
+  line-height: 1.6;
+}
+
+.receipt-appreciation strong {
+  display: block;
+  font-size: 11px;
+  color: #0a1931;
+  margin: 2px 0;
+}
+
+.receipt-heart {
+  color: #ea580c;
+  font-size: 16px;
+  margin-top: 4px;
+}
+
+/* Thank You section (for donation receipt) */
+.receipt-thankyou-title {
+  font-size: 22px;
+  font-weight: 900;
+  color: #0a1931;
+  font-style: italic;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.receipt-thankyou-heart {
+  color: #ea580c;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.receipt-thankyou-desc {
+  font-size: 9.5px;
+  color: #475569;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+.receipt-shield {
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+/* ── Footer ── */
+.receipt-footer {
+  position: relative;
+  z-index: 1;
+  background: #f8fafc;
+  border-top: 2px solid #0a1931;
+  display: flex;
+  gap: 0;
+  align-items: stretch;
+}
+
+.receipt-footer__section {
+  padding: 10px 14px;
+  border-right: 1px solid #e2e8f0;
+  flex: 1;
+  font-size: 9px;
+  color: #334155;
+  line-height: 1.7;
+}
+
+.receipt-footer__section:last-child { border-right: none; }
+
+.receipt-footer__title {
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: #0a1931;
+  background: #e2e8f0;
+  padding: 2px 6px;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.receipt-footer__badges {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 14px;
+}
+
+.receipt-badge-circle {
+  text-align: center;
+  font-size: 8.5px;
+  font-weight: 800;
+  color: #047857;
+  border: 1.5px solid #10b981;
+  border-radius: 50%;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+  flex-shrink: 0;
+  line-height: 1.2;
+  box-shadow: 0 2px 6px rgba(16, 185, 129, 0.15);
+}
+
+.receipt-badge-circle span {
+  font-size: 11px;
+  line-height: 1;
+}
+
+/* Bottom note strips */
+.receipt-note-strip {
+  position: relative;
+  z-index: 1;
+  background: #ffffff;
+  text-align: center;
+  font-size: 8.5px;
+  color: #64748b;
+  padding: 4px 20px;
+  border-top: 1px solid #e2e8f0;
+  font-style: italic;
+}
+
+.receipt-tagline-strip {
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(90deg, #F07420 0%, #ea580c 50%, #F07420 100%);
+  color: #ffffff;
+  text-align: center;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  padding: 6px 20px;
+  text-transform: uppercase;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}

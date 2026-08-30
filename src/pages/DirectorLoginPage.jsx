@@ -228,7 +228,8 @@ export default function DirectorLoginPage({ onLoginSuccess }) {
           <div className="dl-attempts-bar" aria-label={`${failedAttempts} failed attempts`}>
             {Array.from({ length: 5 }).map((_, i) => {
               const active = i < failedAttempts;
-              const classStr = `dl-attempts-bar__pip${active ? ' dl-attempts-bar__pip--active' : ''}`;
+              const critical = failedAttempts >= 4;
+              const classStr = `dl-attempts-bar__pip${active ? (critical ? ' dl-attempts-bar__pip--critical' : ' dl-attempts-bar__pip--active') : ''}`;
               return <span key={i} className={classStr} aria-hidden="true" />;
             })}
           </div>
