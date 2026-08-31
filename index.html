@@ -48,35 +48,44 @@
   <!-- ── Razorpay Payment Gateway ── -->
   <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
 
-  <!-- ── Structured Data (JSON-LD) for Google Rich Snippets & Knowledge Graph ── -->
+  <!-- ── Structured Data (JSON-LD) for Google Site Name, Rich Snippets & Knowledge Graph ── -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "NGO",
-      "name": "Divyayatra Social Foundation",
-      "alternateName": "DYSF",
-      "url": "https://www.divyayatrasocialfoundation.in",
-      "logo": "https://www.divyayatrasocialfoundation.in/logo.png",
-      "email": "divyayatrasocial@gmail.com",
-      "telephone": "+91-9026491229",
-      "description": "Divyayatra Social Foundation is a registered Section 8 non-profit organization dedicated to empowering communities in Varanasi and Uttar Pradesh through Education, Healthcare, Agriculture, Women Empowerment, Social Reform, and Grievance Redressal.",
-      "taxID": "U88900UP2024NPL210123",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Daniyalpur, Shivpur",
-        "addressLocality": "Varanasi",
-        "addressRegion": "Uttar Pradesh",
-        "postalCode": "221104",
-        "addressCountry": "IN"
-      },
-      "nonprofitStatus": "Nonprofit501c3",
-      "founder": {
-        "@type": "Person",
-        "name": "Sandeep Patel",
-        "jobTitle": "Director"
-      },
-      "sameAs": [
-        "https://www.divyayatrasocialfoundation.in"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://www.divyayatrasocialfoundation.in/#website",
+          "name": "Divyayatra Social Foundation",
+          "alternateName": ["Divyayatra Foundation", "DYSF"],
+          "url": "https://www.divyayatrasocialfoundation.in/"
+        },
+        {
+          "@type": "NGO",
+          "@id": "https://www.divyayatrasocialfoundation.in/#organization",
+          "name": "Divyayatra Social Foundation",
+          "alternateName": "DYSF",
+          "url": "https://www.divyayatrasocialfoundation.in/",
+          "logo": "https://www.divyayatrasocialfoundation.in/logo.png",
+          "email": "divyayatrasocial@gmail.com",
+          "telephone": "+91-9026491229",
+          "description": "Divyayatra Social Foundation is a registered Section 8 non-profit organization dedicated to empowering communities in Varanasi and Uttar Pradesh through Education, Healthcare, Agriculture, Women Empowerment, Social Reform, and Grievance Redressal.",
+          "taxID": "U88900UP2024NPL210123",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Daniyalpur, Shivpur",
+            "addressLocality": "Varanasi",
+            "addressRegion": "Uttar Pradesh",
+            "postalCode": "221104",
+            "addressCountry": "IN"
+          },
+          "nonprofitStatus": "Nonprofit501c3",
+          "founder": {
+            "@type": "Person",
+            "name": "Sandeep Patel",
+            "jobTitle": "Director"
+          }
+        }
       ]
     }
   </script>
