@@ -166,7 +166,11 @@ export default function DonateModal({ isOpen, onClose }) {
             {!isSetupDone && (
               <div className="modal-setup-warn">
                 <strong>⚙️ Setup required</strong>
-                Payment gateway keys not yet configured. Fill in your details below to test the form. See <code>.env</code> and <code>apps-script/SETUP.md</code> to enable live payments.
+                Payment gateway keys not yet configured. Fill in your details below to test the form. 
+
+              {/* See <code>.env</code> and <code>apps-script/SETUP.md</code> to enable live payments. */}
+
+
               </div>
             )}
 
